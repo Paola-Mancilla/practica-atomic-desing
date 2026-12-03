@@ -1,0 +1,38 @@
+.user-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid #ece6f7;
+  margin-bottom: 18px;
+}
+
+.user-header__info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.user-header__name {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #1f1635;
+}
+
+.user-header__email {
+  margin: 4px 0 0;
+  font-size: 0.85rem;
+  color: #6b6280;
+}
+
+.user-header__edit {
+  background: #f3e8ff;
+  border: none;
+  border-radius: 10px;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  font-size: 1rem;
+}

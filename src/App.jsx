@@ -1,12 +1,7 @@
-import MenuList from './components/organisms/MenuList'
-import './App.css'
+import ProfilePage from './pages/ProfilePage'
 
 function App() {
-  return (
-    <main style={{ maxWidth: '420px', margin: '32px auto', padding: '16px' }}>
-      <MenuList />
-    </main>
-  )
+  return <ProfilePage />
 }
 
 export default App

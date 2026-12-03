@@ -1,0 +1,24 @@
+.btn {
+  width: 100%;
+  padding: 13px 16px;
+  border-radius: 12px;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn--primary {
+  background-color: #7c3aed;
+  color: #ffffff;
+}
+
+.btn--danger {
+  background-color: #fee2e2;
+  color: #dc2626;
+}

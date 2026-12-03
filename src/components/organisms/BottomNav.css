@@ -1,0 +1,25 @@
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  background: #ffffff;
+  border-top: 1px solid #ece6f7;
+  padding: 10px 0;
+  margin-top: auto;
+}
+
+.bottom-nav__item {
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: #8c80a1;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.bottom-nav__item.active {
+  color: #7c3aed;
+  font-weight: 700;
+}

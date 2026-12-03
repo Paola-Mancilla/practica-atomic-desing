@@ -1,0 +1,29 @@
+.profile-template {
+  max-width: 420px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: #faf8ff;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid #ece6f7;
+  border-right: 1px solid #ece6f7;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.profile-template__top {
+  padding: 18px 20px 8px;
+}
+
+.profile-template__top h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  color: #1f1635;
+}
+
+.profile-template__content {
+  padding: 12px 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
